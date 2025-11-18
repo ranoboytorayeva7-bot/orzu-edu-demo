@@ -1,0 +1,13 @@
+frontend/
+│
+├─ src/
+│   ├─ App.tsx        # Bosh sahifa va routing
+│   ├─ index.tsx      # React ishga tushirish
+│   ├─ components/    # Barcha komponentlar
+│   │   ├─ LoginForm.tsx
+│   │   ├─ Dashboard.tsx
+│   │   └─ GroupList.tsx
+│   └─ api/           # Backend bilan bog‘lanish
+│       └─ api.ts
+├─ package.json
+└─ tailwind.config.js
