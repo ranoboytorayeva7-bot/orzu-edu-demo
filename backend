@@ -1,0 +1,15 @@
+backend/
+│
+├─ server.ts          # Asosiy server fayli
+├─ package.json       # Node.js paketlar
+├─ .env               # Server sozlamalari (DB va JWT)
+├─ models/            # Ma’lumotlar bazasi modellar
+│   ├─ student.ts
+│   ├─ group.ts
+│   └─ payment.ts
+├─ routes/            # API yo‘llari
+│   ├─ auth.ts
+│   ├─ students.ts
+│   ├─ groups.ts
+│   └─ payments.ts
+└─ db.ts              # PostgreSQL bog‘lanishi
